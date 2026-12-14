@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — AURA TV</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#05070d">
+<link rel="icon" type="image/png" href="img/logo-160.png">
+<style>
+@font-face { font-family: "Bricolage"; font-weight: 600 800; font-display: swap; src: url(fonts/bricolage-latin.woff2) format("woff2-variations"); }
+@font-face { font-family: "Instrument"; font-weight: 400 700; font-display: swap; src: url(fonts/instrument-latin.woff2) format("woff2-variations"); }
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(70% 40% at 80% 0%, rgba(34,211,245,.12), transparent 70%), #05070d; color: #c9d3e3; font: 400 17px/1.7 "Instrument", system-ui, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+.cadre { width: min(820px, 100% - 40px); margin: 0 auto; padding: 32px 0 80px; }
+.haut { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 48px; }
+.marque { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font: 800 19px "Bricolage", system-ui, sans-serif; letter-spacing: .04em; }
+.marque img { width: 44px; height: auto; }
+.marque b { background: linear-gradient(100deg, #22d3f5, #2d7ff0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.haut nav { display: flex; gap: 10px; flex-wrap: wrap; }
+.haut nav a { color: #e9f1fc; text-decoration: none; font-weight: 600; font-size: 15px; padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.04); }
+.haut nav a:hover { background: rgba(255,255,255,.1); }
+h1 { font: 800 clamp(32px, 5vw, 48px)/1.08 "Bricolage", system-ui, sans-serif; letter-spacing: -.03em; color: #fff; margin: 0 0 10px; text-wrap: balance; }
+.version { color: #8fa0b8; margin: 0 0 40px; }
+h2 { font: 700 22px/1.25 "Bricolage", system-ui, sans-serif; letter-spacing: -.015em; color: #fff; margin: 40px 0 12px; }
+p { margin: 0 0 14px; text-wrap: pretty; }
+a { color: #7fe3fa; }
+:focus-visible { outline: 2.5px solid #22d3f5; outline-offset: 3px; border-radius: 6px; }
+footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.1); color: #8fa0b8; font-size: 15px; }
+</style>
+</head>
+<body>
+<div class="cadre">
+  <header class="haut">
+    <a class="marque" href="./"><img src="img/logo-160.webp" alt="" width="44" height="31">AURA <b>TV</b></a>
+    <nav><a href="confidentialite.html">Version française</a><a href="./">Back to the site</a></nav>
+  </header>
+  <main>
+    <h1>Privacy policy — AURA TV</h1>
+    <p class="version">MR Digital Solutions · Version of November 13, 2026</p>
+    <h2>1. Scope and controller</h2>
+    <p>This document describes how AURA TV works as of 13 November 2026. The data controller is MR Digital Solutions, sole trader (SIRET 834 059 453 00029, RCS Lyon; contact: <a href="mailto:contact@mrdigitalsolutions.fr">contact@mrdigitalsolutions.fr</a>).</p>
+    <p>AURA TV does not send your playlists, history or favourites to our servers: they stay on your device. An online account is only required for the free trial and for AURA TV+; it only contains the data described in section 5.</p>
+    <h2>2. Data stored on the device</h2>
+    <p>The player stores playlist settings in the app’s or browser’s storage: name, server address, username, password, M3U and EPG links, any metadata key and account information returned by the provider.</p>
+    <p>The catalogue, its synchronisation backups, local profiles, favourites, playback positions and history, hidden categories, language and playback preferences, the parental control code (stored as a salted hash, never in clear text) and locked categories are also kept locally, notably through IndexedDB and local storage. Downloaded videos are kept in the app’s private storage or, on a computer, in the folder chosen by the user (“AURA TV” subfolder), and can be deleted in Downloads. They take up local space and are not synchronised between devices.</p>
+    <p>Profiles and playlists separate usage within the interface. This separation is not a secure access control between people who have access to the same device. Credentials are not stored in an encrypted vault by this version.</p>
+    <h2>3. Purposes and legal bases</h2>
+    <p>Settings and catalogues are used to connect to the chosen provider and display its content. History, favourites and settings are used to personalise use, resume playback and apply the user’s preferences.</p>
+    <p>Metadata lookups and calls to sports services are used to enrich the details pages and sports pages.</p>
+    <p>Online account data is used to: create and secure your access (performance of the contract); manage the trial, subscription, lifetime offer and the number of authorised devices (performance of the contract); prevent abuse, such as repeating the trial or sharing an account beyond the device limit (legitimate interest); process payments, issue invoices and keep the accounts (performance of the contract and legal obligation). No general consent is inferred from simply reading this text, and features that require consent are only enabled with your choice.</p>
+    <h2>4. Exchanges with the provider and third-party services</h2>
+    <p>Connecting and playing send the IPTV provider the necessary requests, which may include its access credentials and the references of the requested streams. M3U links and some playback URLs may themselves contain credentials.</p>
+    <p>On Windows, a local relay running on the user’s computer forwards some requests to the provider; it may process connection URLs and credentials, but does not send them to MR Digital Solutions. If a file contains audio that the player cannot decode, the audio is converted locally on the device, without sending the content to an AURA TV server.</p>
+    <p>Searches for content pages and recommendations contact in particular TMDB and its image servers. They may send a searched title, a year, a work identifier, language parameters and an API key. The live Sport pages may contact third-party sports data services (notably ESPN) and image servers for logos. Demo images may come from Unsplash; the fonts in this version are loaded from Google Fonts.</p>
+    <p>If the enhanced TV guide is used (AURA TV+ or trial, “Backup guide” option enabled), the app contacts third-party programme-guide servers (xmltvfr.fr, iptv-epg.org and open-epg.com) to download public TV listings. These servers see the user’s IP address; no other personal data is sent to them.</p>
+    <p>The servers contacted may receive connection data such as the IP address and technical request information. They apply their own terms and policies. The countries of processing, any international transfers and the applicable safeguards depend on these services. Titles, synopses and images received from the provider are not all controlled by MR Digital Solutions.</p>
+    <h2>5. Online account, trial, subscription, devices and payments</h2>
+    <p>For the trial and AURA TV+, we process the following data:</p>
+    <p>Account: your email address, an account identifier, the creation and sign-in dates and the technical information needed to secure sign-in.</p>
+    <p>Trial: the start date and a minimal record (email address or a hash of it) used to grant the trial only once per address.</p>
+    <p>Subscription: the plan (monthly, 6-month, yearly, lifetime or gifted), the access end date, the renewal status and the origin of the access.</p>
+    <p>Devices: a random identifier generated by the app, a device name (for example “Android” or “Samsung TV”) and the date of last use, in order to apply the 2-device limit. We do not use the MAC address, the serial number or targeted advertising.</p>
+    <p>Payment: card payment is processed by Stripe. We neither receive nor store your card number; we receive your email address, a Stripe customer identifier, the payment status, the amount and the invoices. For purchases made through an app store (Microsoft Store, Google Play), the store processes the payment itself.</p>
+    <p>Service providers involved in this processing: Supabase (database hosting and authentication; hosting region: European Union, Ireland), an email sending provider (Brevo) for sign-in codes, and Stripe for payments and receipt emails. These providers may process data outside the European Union with the safeguards provided for by the regulations (for example standard contractual clauses). We do not use this data for advertising purposes and do not sell it.</p>
+    <p>Retention periods: account and subscription data are kept as long as the account exists. You can delete your account at any time from the settings (Account &gt; Delete my account); the account data is then deleted, except for data we must keep (invoices and accounting records, for the legal period) and a minimal record preventing the trial from being repeated, kept as long as necessary to prevent abuse.</p>
+    <h2>6. Retention and local deletion</h2>
+    <p>Local settings, catalogue backups and usage data do not yet have an automatic time-based purge. They may remain in the device’s storage until deleted by the user or the system. Changing playlist or removing a profile does not guarantee that all backups and old entries are deleted.</p>
+    <p>In the browser, clearing all AURA TV site data deletes the associated local storage and requires the playlists to be reconnected. In installed apps, uninstalling AURA TV or clearing its data from the system deletes the app’s local storage; videos saved in a folder chosen by the user must be deleted from that folder. This local deletion does not erase data already held by providers or third-party services, nor your online account (see section 5).</p>
+    <h2>7. Security and access control</h2>
+    <p>Avoid sharing your playlist files, screenshots containing credentials or private playback links. Access to the device’s files and data must be protected. The credentials you enter must not be reused as your email password. Do not share your sign-in codes.</p>
+    <p>Local storage does not rule out the risks of a shared, compromised or backed-up device. The parental control code restricts access to locked categories in the app; it does not protect the device’s files. Online account data is protected by access rules that limit each account to its own data.</p>
+    <h2>8. Rights and requests</h2>
+    <p>Depending on the applicable regulations and the conditions they provide, you may in particular have rights of access, rectification, erasure, restriction, objection and portability, as well as the right to withdraw consent for processing based on consent.</p>
+    <p>You can delete your account from the app, or send your requests to MR Digital Solutions at <a href="mailto:contact@mrdigitalsolutions.fr">contact@mrdigitalsolutions.fr</a>. For data held by your IPTV provider or other independent controllers, a request to them may be necessary.</p>
+    <p>You can lodge a complaint with the competent data protection authority where the regulations provide for it; in France, this is the CNIL. AURA TV’s parental control (a four-digit code that locks categories) is not an age verification mechanism.</p>
+    <h2>9. Updates</h2>
+    <p>Any significant change to the processing, for example the addition of synchronisation between devices, will be reflected in a new dated version of this document and communicated to users in accordance with the applicable rules.</p>
+  </main>
+  <footer>© 2026 AURA TV · MR Digital Solutions · <a href="mailto:contact@mrdigitalsolutions.fr">contact@mrdigitalsolutions.fr</a></footer>
+</div>
+</body>
+</html>
