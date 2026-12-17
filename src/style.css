@@ -312,13 +312,16 @@ details p { color: var(--gris); padding: 0 50px 24px 0; font-size: 17px; line-he
 
 /* ───── Pied de page ───── */
 footer { padding: 30px 0 max(28px, env(safe-area-inset-bottom, 0px)); color: var(--gris); }
-.mot-geant { overflow: hidden; opacity: .8; }
+.mot-geant { overflow: hidden; }
 footer .wrap { width: min(1460px, 100% - 2 * var(--gutter)); }
 footer { background: linear-gradient(180deg,transparent 0%, #091528 48%, #050810 100%); }
 .f-main::before { content:""; position:absolute; inset:0 0 auto; height:1px; background:linear-gradient(90deg,transparent,#2797bf 28%,#62eaff 50%,#446cdd 72%,transparent); box-shadow:0 0 24px #229dff66; }
-.mot-geant span { display: flex; justify-content: center; gap: .12em; font: 800 clamp(5rem, 22vw, 20rem)/.86 var(--titre); letter-spacing: -.06em; font-variation-settings: "wdth" 82; background: var(--argent); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .04em; }
-.mot-geant b { background: var(--grad-texte); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.f-main { position:relative; display:grid; grid-template-columns:1.55fr .9fr 1.1fr 1fr; gap:clamp(24px,4vw,80px); padding:clamp(36px,4vw,64px) 0; }
+.mot-geant span { display: flex; justify-content: center; gap: .12em; font: 800 clamp(5rem, 22vw, 20rem)/.86 var(--titre); letter-spacing: -.06em; font-variation-settings: "wdth" 82; }
+/* Chaque dégradé couvre aussi le débord des lettres dû à l’approche négative. */
+.mot-geant i, .mot-geant b { font-style: normal; padding: 0 .1em .04em; margin-inline: -.1em; background: var(--argent); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mot-geant b { background-image: var(--grad-texte); }
+.f-main, .f-legal { display:grid; grid-template-columns:1.55fr .9fr 1.1fr 1fr; gap:clamp(24px,4vw,80px); }
+.f-main { position:relative; padding:clamp(36px,4vw,64px) 0; }
 .f-brand,.f-col { display:flex; flex-direction:column; align-items:flex-start; }
 .f-brand { gap:18px; }
 .f-brand .brand { margin:0; font-size:23px; }
@@ -330,13 +333,13 @@ footer { background: linear-gradient(180deg,transparent 0%, #091528 48%, #050810
 .f-col h3,.f-legal h4 { font:700 12px var(--corps); letter-spacing:.15em; text-transform:uppercase; }
 .f-col h3 { margin-bottom:8px; color:var(--cyan-clair); }
 .f-col a:hover,.f-legal a:hover { color:white; }
-.f-legal { display:grid; grid-template-columns:1.4fr 1fr; gap:clamp(32px,6vw,104px); padding-block:32px; border-top:1px solid var(--ligne); font-size:14px; line-height:1.65; color:#aab8cf; }
+.f-legal > div:first-child { grid-column:1 / -2; max-width:960px; }
+.f-legal { padding-block:32px; border-top:1px solid var(--ligne); font-size:14px; line-height:1.65; color:#aab8cf; }
 .f-legal h4 { color:#e1e9fa; margin-bottom:10px; }
 .f-legal p + p { margin-top:8px; }
 .f-legal a { text-decoration:none; }
-.f-mail { overflow-wrap:anywhere; }
-.f-links { display:flex; flex-wrap:wrap; gap:6px 22px; margin-top:10px; color:var(--cyan-clair); font-weight:600; }
-.f-links a:hover,.f-mail:hover { text-decoration:underline; text-underline-offset:4px; }
+.f-links { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:10px; color:var(--cyan-clair); font-weight:600; }
+.f-links a:hover { text-decoration:underline; text-underline-offset:4px; }
 .f-bottom { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding-top:24px; border-top:1px solid var(--ligne); font-size:14px; }
 .f-bottom a.lien-souligne { color:#eef5ff; font-weight:600; }
 .f-up { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600; color: #fff; }
@@ -397,7 +400,9 @@ footer::before { inset: -60px 0 auto; height: min(34vw, 460px); -webkit-mask-ima
   .sport-grid { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
   .f-main { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .f-brand { grid-column: 1 / -1; }
+  .f-legal > div:first-child { grid-column:auto; }
   .f-legal { grid-template-columns: minmax(0, 1fr); }
+  .f-links { flex-direction:row; flex-wrap:wrap; justify-content:flex-start; gap:10px 24px; }
 }
 @media (max-width: 680px) {
   .top .bar { padding-left: 12px; gap: 10px; }
