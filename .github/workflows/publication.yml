@@ -3,6 +3,8 @@ name: Publication du site
 on:
   push:
     branches: [main]
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -24,6 +26,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: node outils/version-publique.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

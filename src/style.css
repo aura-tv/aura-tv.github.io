@@ -423,3 +423,9 @@ footer::before { inset: -60px 0 auto; height: min(34vw, 460px); -webkit-mask-ima
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .tile:hover, .step:hover, .plan:hover, .dl .card:hover { transform: none; }
 }
+
+.guide { max-width:860px; margin:24px auto; text-align:left }
+.guide video { width:100%; height:auto; border-radius:16px; margin-bottom:12px }
+.guide a { display:inline-block; color:var(--cyan-clair); margin-bottom:24px }
+.guide p { padding-right:0 }
+.guide summary { text-align:left }
