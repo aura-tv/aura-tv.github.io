@@ -32,6 +32,7 @@ const captions = {
 function appliquer(next) {
   lang = next;
   root.lang = next;
+  document.title = next === 'en' ? 'AURA TV — IPTV player for Windows, Android and Android TV' : document.querySelector('meta[property="og:title"]').content;
   document.dispatchEvent(new CustomEvent('langue-avant'));
   nodes.forEach((el) => { el.innerHTML = next === 'en' ? el.dataset.en : el.dataset.fr; });
   $$('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === next)));
