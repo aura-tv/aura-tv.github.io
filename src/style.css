@@ -326,8 +326,7 @@ footer { background: linear-gradient(180deg,transparent 0%, #091528 48%, #050810
 .f-brand { gap:18px; }
 .f-brand .brand { margin:0; font-size:23px; }
 .f-brand p { max-width:32ch; font-size:17px; line-height:1.55; text-wrap:balance; }
-.f-brand .btn.discord { min-height:44px; padding:0 20px; font-size:15px; color:#e3eaff; background:#748bff12; border:1px solid #879cff55; box-shadow:none; }
-.f-brand .btn.discord:hover { color:#263473; }
+.f-brand .btn.discord { min-height:44px; padding:0 20px; font-size:15px; }
 .f-brand .btn.discord .dc-ico { animation:none; width:20px; height:20px; }
 .f-col { gap:13px; font-size:16px; }
 .f-col h3,.f-legal h4 { font:700 12px var(--corps); letter-spacing:.15em; text-transform:uppercase; }
