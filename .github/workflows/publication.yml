@@ -3,8 +3,9 @@ name: Publication du site
 on:
   push:
     branches: [main]
-  release:
-    types: [published]
+  workflow_run:
+    workflows: ["Nouvelle version AURA TV"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:

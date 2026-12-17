@@ -1,0 +1,14 @@
+name: Nouvelle version AURA TV
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Actualisation du site depuis la branche principale."
