@@ -15,4 +15,6 @@ const file = 'index.html';
 const html = await readFile(file,'utf8');
 if (!html.includes('class="dl-version"')) throw Error('Bloc version absent');
 await writeFile(file,html.replace(/<p class="dl-version".*?<\/p>/,'<p class="dl-version" data-en="Current version: <strong>'+version+'</strong> · released '+date('en-GB')+'">Version actuelle : <strong>'+version+'</strong> · publiée le '+date('fr-FR')+'</p>'));
+// Lu par l'application (Windows et APK direct) pour annoncer une nouvelle version. Numéro public seulement, jamais le build.
+await writeFile('public/version.json',JSON.stringify({version,date:release.published_at.slice(0,10)})+'\n');
 console.log('Version publique vérifiée',version);

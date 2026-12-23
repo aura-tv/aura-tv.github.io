@@ -1,6 +1,6 @@
 """Construit les pages légales du site (public/*.html) à partir des textes validés de l'appli.
 
-Source : G:/sublimetv/docs/legal/*.md (textes du 13 novembre 2026).
+Source : G:/sublimetv/docs/legal/*.md (conditions du 13 novembre 2026, confidentialité du 23 décembre 2026).
 Seule l'adresse de contact est remplacée par contact@mrdigitalsolutions.fr.
 Usage : python outils/pages-legales.py
 """
